@@ -94,7 +94,7 @@ Sort: featured first, then newest `date`.
 2. Extract title, business question, problem/approach/result, tools, demo link, first screenshot.
 3. If the README lacks problem, approach or result, **stop and tell me what to add to the README** — fix the README, not the website.
 4. Add the entry to `data/projects.json`. Copy the screenshot to `assets/projects/` if there is one.
-5. Show me the diff, then give me the git commands.
+5. Commit and push to `main`, then tell me in plain language what changed.
 
 A good project README has: one-line summary, the business question, data used, approach, key result (with a chart/screenshot), tools, how to run it.
 
@@ -117,4 +117,4 @@ A good project README has: one-line summary, the business question, data used, a
 ## Git
 - Small commits with clear messages in English, e.g. `Add project: churn analysis`, `Fix dark mode contrast on skills`.
 - Never force-push. Never commit to a branch other than `main` unless I ask.
-- Give me the commands; I run them myself.
+- Claude may commit and push directly to `main` (decided Nov 2026). Tell me what was pushed.

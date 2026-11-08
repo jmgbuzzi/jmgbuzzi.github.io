@@ -1,3 +1,37 @@
 {
-  "projects": []
+  "projects": [
+    {
+      "title": "Wayfair Rugs Market Intelligence: AI Agents",
+      "question": "How can a category team spot trends and benchmark competitors faster?",
+      "summary": "Rebuilt 4 connected n8n workflows that turn a one-line category request into a trend report, a Wayfair vs Amazon vs Walmart benchmark, an on-brand content strategy and a dashboard. Externship (Extern × Wayfair), completed with certificate.",
+      "tools": ["n8n", "AI agents", "Mistral", "Prompt engineering", "JavaScript"],
+      "repo": "https://github.com/jmgbuzzi/wayfair-rugs-market-intelligence-agents",
+      "demo": null,
+      "image": "assets/projects/wayfair-rugs-market-intelligence-agents.png",
+      "date": "2026-08",
+      "featured": true
+    },
+    {
+      "title": "Event Portfolio Analytics",
+      "question": "Which event types should a client scale, and which should it drop, on a fixed budget?",
+      "summary": "Cleaned 3 messy tables (duplicates, orphan bookings, missing prices), built a profitability analysis by event type and neighbourhood in Excel, and recommended scaling Hike and Yoga and dropping Workshop (−€93 per event).",
+      "tools": ["Excel", "SUMPRODUCT", "INDEX/MATCH", "Data cleaning"],
+      "repo": "https://github.com/jmgbuzzi/event-portfolio-analytics-excel",
+      "demo": null,
+      "image": "assets/projects/event-portfolio-analytics-excel.png",
+      "date": "2026-09",
+      "featured": true
+    },
+    {
+      "title": "Car Sales Market Analysis",
+      "question": "How concentrated is the car market, and what drives price?",
+      "summary": "Led a 5-person team analyzing 168 car models in pandas: the top 5 brands hold 62% of sales, premium brands only 5.6%, and horsepower correlates 0.85 with price.",
+      "tools": ["Python", "pandas", "Matplotlib", "Seaborn"],
+      "repo": "https://github.com/jmgbuzzi/car-sales-market-analysis-pandas",
+      "demo": null,
+      "image": "assets/projects/car-sales-market-analysis-pandas.png",
+      "date": "2025-12",
+      "featured": false
+    }
+  ]
 }

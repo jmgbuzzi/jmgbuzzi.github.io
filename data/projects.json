@@ -3,7 +3,7 @@
     {
       "title": "Wayfair Rugs Market Intelligence: AI Agents",
       "question": "How can a category team spot trends and benchmark competitors faster?",
-      "summary": "Rebuilt 4 connected n8n workflows that turn a one-line category request into a trend report, a Wayfair vs Amazon vs Walmart benchmark, an on-brand content strategy and a dashboard. Externship (Extern × Wayfair), completed with certificate.",
+      "summary": "Built 4 connected n8n workflows (from program starter templates) that turn a one-line category request into a trend report, a Wayfair vs Amazon vs Walmart benchmark, an on-brand content strategy and a dashboard. Externship (Extern × Wayfair), completed with certificate.",
       "tools": ["n8n", "AI agents", "Mistral", "Prompt engineering", "JavaScript"],
       "repo": "https://github.com/jmgbuzzi/wayfair-rugs-market-intelligence-agents",
       "demo": null,

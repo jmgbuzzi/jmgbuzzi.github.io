@@ -1,6 +1,17 @@
 {
   "projects": [
     {
+      "title": "Breaking Games Holiday Game Plan: SQL Analytics",
+      "question": "What should an indie board game publisher reprint and where should its ad money go before the holidays?",
+      "summary": "Modeled 6 Shopify and Meta exports in SQLite and found that Dwellings of Eldervale drives 65% of revenue, Meta costs $329 per checkout session and real cart abandonment is 51%, not 91%. Turned it into a reorder list, a Q4 ad plan and a dashboard. Externship (Extern × Breaking Games), completed with Professional Award.",
+      "tools": ["SQL", "SQLite", "Data modeling", "Chart.js", "HTML"],
+      "repo": "https://github.com/jmgbuzzi/breaking-games-sql-holiday-analytics",
+      "demo": null,
+      "image": "assets/projects/breaking-games-sql-holiday-analytics.png",
+      "date": "2026-12",
+      "featured": true
+    },
+    {
       "title": "Wayfair Rugs Market Intelligence: AI Agents",
       "question": "How can a category team spot trends and benchmark competitors faster?",
       "summary": "Built 4 connected n8n workflows (from program starter templates) that turn a one-line category request into a trend report, a Wayfair vs Amazon vs Walmart benchmark, an on-brand content strategy and a dashboard. Externship (Extern × Wayfair), completed with certificate.",
